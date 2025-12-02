@@ -1,0 +1,12 @@
+echo "# BWeather" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/developeratiqur/BWeather.git
+git push -u origin main
+
+
+git remote add origin https://github.com/developeratiqur/BWeather.git
+git branch -M main
+git push -u origin main

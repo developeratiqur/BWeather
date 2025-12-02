@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    height: 500px;
+    background-image: url('image/bg-child.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}

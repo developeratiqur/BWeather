@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bangladesh 7-Day Weather</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">WB</div>
+        <div>
+          <h1>BWeather — 7 Day</h1>
+        </div>
+      </div>
+
+      <div class="controls">
+        <input id="cityInput" placeholder="City in Bangladesh (e.g. Dhaka)" />
+        <button class="btn" id="searchBtn">Search</button>
+      </div>
+    </header>
+
+    <section class="main-card">
+      <div class="left">
+        <div class="current" id="currentCard">
+          <div class="icon" id="currentIcon">☀️</div>
+          <div class="meta">
+            <h2 id="cityName">Dhaka</h2>
+            <p id="currentSummary">Loading current weather…</p>
+            <div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap;">
+              <div class="chip" id="tempChip">— °C</div>
+              <div class="chip" id="windChip">— km/h</div>
+              <div class="chip" id="precipChip">—</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="forecast" id="forecastRow" aria-live="polite">
+          <!-- 7 day cards injected here -->
+        </div>
+
+      </div>
+
+      <aside class="right">
+        <h3>Location & Info</h3>
+        <div class="coords" id="coords">Lat: —, Lon: —</div>
+        <div id="moreInfo">Search a city and get a 7-day forecast. Timezone shown is Asia/Dhaka.</div>
+
+        <div class="attribution">
+          Data: Open-Meteo (free) • Icons: simple mapping
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      Tip: try cities like Dhaka, Chattogram, Sylhet, Rajshahi, Rangpur, Barisal, Cox's Bazar.
+    </footer>
+  </div>
+<script src="app.js"></script>
+</body>
+</html>
